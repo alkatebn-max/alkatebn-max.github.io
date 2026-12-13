@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.alkatebnmax.mediatorcard",
+    "sha256_cert_fingerprints": ["F8:89:57:E1:AB:98:32:1C:BB:14:62:13:6B:BB:A1:74:CE:B7:DE:FC:D2:F7:08:1B:95:FB:CC:9D:35:38:E2:3D"]
+  }
+}]
